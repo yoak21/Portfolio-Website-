@@ -19,7 +19,7 @@ export default function About() {
     >
       <SectionHeading>About me</SectionHeading>
       <p className="mb-3 text-left">
-        Backend Developer with 2.8 years of experience building scalable, secure backend systems for fintech and real-time
+        Backend Developer with 2 years of experience building scalable, secure backend systems for fintech and real-time
         SaaS platforms. Skilled in Java, Spring Boot, REST APIs, Kafka-driven microservices, and WebSocket-based
         real-time features, with hands-on experience in Spring Security, JWT, and performance optimization.
       </p>

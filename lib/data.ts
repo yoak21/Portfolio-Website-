@@ -40,12 +40,12 @@ export const experiencesData = [
     date: "2022 - 2024",
   },
   {
-    title: "Associate Software Engineer",
+    title: "Software Engineer Intern",
     location: "Flocci Technologies Private Ltd.",
     description:
       "Developed backend services using Spring Boot \n Built REST APIs, implemented WebSocket-based live communication, secured APIs with JWT, and worked with MongoDB to support scalable real-time features ",
     icon: React.createElement(CgWorkAlt),
-    date: "Jan 2024 - Nov 2024",
+    date: "May 2024 - Oct 2024",
   },
   {
     title: "Software Engineer",
