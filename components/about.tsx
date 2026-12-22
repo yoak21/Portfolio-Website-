@@ -19,9 +19,17 @@ export default function About() {
     >
       <SectionHeading>About me</SectionHeading>
       <p className="mb-3 text-left">
-        Backend Developer with 2 years of experience building scalable, secure backend systems for fintech and real-time
-        SaaS platforms. Skilled in Java, Spring Boot, REST APIs, Kafka-driven microservices, and WebSocket-based
-        real-time features, with hands-on experience in Spring Security, JWT, and performance optimization.
+        I'm passionate about solving real-world problems through
+        technology and building solutions that make a meaningful
+        impact. I enjoy exploring new technologies, understanding
+        how things work and turning complex challenges into
+        practical solutions.
+      </p>
+       <p className="mb-3 text-left">
+        A quick learner who adapts to changing environments
+        and enjoys taking on new challenges. I believe in
+        continuous learning, collaborating with others and
+        constantly improving my engineering skills.
       </p>
     </motion.section>
   );

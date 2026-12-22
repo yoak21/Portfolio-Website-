@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -12,7 +13,8 @@ import { useActiveSectionContext } from "@/context/active-section-context";
 
 export default function Intro() {
   const { ref } = useSectionInView("Home", 0.5);
-  const { setActiveSection, setTimeOfLastClick } = useActiveSectionContext();
+  const { setActiveSection, setTimeOfLastClick } =
+    useActiveSectionContext();
 
   return (
     <section
@@ -20,63 +22,58 @@ export default function Intro() {
       id="home"
       className="mb-28 max-w-[50rem] text-center sm:mb-0 scroll-mt-[100rem]"
     >
+      {/* Profile Image */}
       <div className="flex items-center justify-center">
-        <div className="relative">
-          <motion.div
-            initial={{ opacity: 0, scale: 0 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{
-              type: "tween",
-              duration: 0.2,
-            }}
-          >
-            <Image
-              src="/Profiler.jpg"
-              alt="Loading"
-              width="192"
-              height="192"
-              quality="95"
-              priority={true}
-              className="h-64 w-64 rounded-full object-cover border-[0.35rem] border-white shadow-xl"
-            />
-          </motion.div>
-          {/* <motion.span
-            className="absolute bottom-0 right-0 text-4xl"
-            initial={{ opacity: 0, scale: 0 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{
-              type: "spring",
-              stiffness: 125,
-              delay: 0.1,
-              duration: 0.7,
-            }}
-          >
-            👋
-          </motion.span>  */}
-        </div>
+        <motion.div
+          initial={{ opacity: 0, scale: 0 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{
+            type: "tween",
+            duration: 0.3,
+          }}
+        >
+          <Image
+            src="/Profiler.jpg"
+            alt="Anurag Ranjan - Backend Engineer"
+            width={192}
+            height={192}
+            quality={95}
+            priority
+            className="h-64 w-64 rounded-full object-cover border-[0.35rem] border-white shadow-xl"
+          />
+        </motion.div>
       </div>
 
-      <motion.h1
-        className="mb-10 mt-4 px-4 text-2xl font-medium !leading-[1.5] sm:text-4xl text-left"
+      {/* Introduction */}
+      <motion.div
+        className="mb-10 mt-6 px-4 text-left"
         initial={{ opacity: 0, y: 100 }}
         animate={{ opacity: 1, y: 0 }}
       >
-        <span className="text-2xl font-semibold">
-          Hello, I'm Anurag Ranjan
-        </span>
-        <span className="block text-xl font-light ">
-          A Backend Developer who enjoys building applications that solve real problems and make life easier.{" "} 
-          I’ve worked on production-level projects and love exploring new ways to create useful, scalable solutions.
-        </span>
-      </motion.h1>
+        <h1 className="text-2xl font-semibold !leading-[1.4] sm:text-4xl">
+          Hi, I'm Anurag Ranjan
+        </h1>
 
+        <h2 className="mt-2 text-xl font-semibold text-gray-700 dark:text-gray-300 sm:text-2xl">
+          Backend Engineer | Java, Spring Boot & GenAI
+        </h2>
+
+        <p className="mt-4 text-base font-light leading-relaxed text-gray-600 dark:text-gray-400 sm:text-lg">
+          Backend Engineer with 2+ years of experience building
+          secure and scalable fintech and SaaS applications.
+          Experienced in Java, Spring Boot, microservices,
+          event-driven architectures and full-stack development,
+          with a growing focus on integrating Generative AI and
+          agentic workflows into enterprise applications.
+        </p>
+      </motion.div>
+
+      {/* Action Buttons and Social Links */}
       <motion.div
-        className="flex flex-col sm:flex-row items-center justify-center gap-8 px-4 text-lg font-medium"
+        className="flex flex-col sm:flex-row items-center justify-center gap-5 px-4 text-lg font-medium"
         initial={{ opacity: 0, y: 100 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{
-          delay: 0.1,
-        }}
+        transition={{ delay: 0.1 }}
       >
         <Link
           href="#contact"
@@ -86,7 +83,7 @@ export default function Intro() {
             setTimeOfLastClick(Date.now());
           }}
         >
-          Contact me here{" "}
+          Contact me
           <BsArrowRight className="opacity-70 group-hover:translate-x-1 transition" />
         </Link>
 
@@ -95,22 +92,26 @@ export default function Intro() {
           href="/My Resume.pdf"
           download
         >
-          Download CV{" "}
+          Download CV
           <HiDownload className="opacity-60 group-hover:translate-y-1 transition" />
         </a>
 
         <a
-          className="bg-white p-4 text-gray-700 hover:text-gray-950 flex items-center gap-2 rounded-full focus:scale-[1.15] hover:scale-[1.15] active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
+          className="bg-white p-4 text-gray-700 hover:text-gray-950 flex items-center justify-center rounded-full focus:scale-[1.15] hover:scale-[1.15] active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
           href="https://www.linkedin.com/in/anurag-ranjan-9b90ba237/"
           target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn profile"
         >
           <BsLinkedin />
         </a>
 
         <a
-          className="bg-white p-4 text-gray-700 flex items-center gap-2 text-[1.35rem] rounded-full focus:scale-[1.15] hover:scale-[1.15] hover:text-gray-950 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
+          className="bg-white p-4 text-gray-700 flex items-center justify-center text-[1.35rem] rounded-full focus:scale-[1.15] hover:scale-[1.15] hover:text-gray-950 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
           href="https://github.com/yoak21"
           target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub profile"
         >
           <FaGithubSquare />
         </a>

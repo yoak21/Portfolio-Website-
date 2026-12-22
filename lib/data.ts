@@ -32,28 +32,30 @@ export const links = [
 
 export const experiencesData = [
   {
+    title: "Technical Consultant - Backend & Gen Ai",
+    location: "LTM, Mumbai",
+    description:
+      "Building secure REST APIs, Kafka-driven workflows and optimized database operations." + 
+       " Integrating GenAI using Spring AI, LLMs, RAG and MCP for intelligent document processing and" +
+       "AI-assisted lending, with Jenkins CI/CD and Docker deployments.",
+    icon: React.createElement(CgWorkAlt)/*(FaReact)*/,
+    date: "Dec 2024 - Present",
+  },
+   {
+    title: "Intern Software Engineer",
+    location: "Flocci Technologies Private Ltd.",
+    description:
+      "Developed Spring Boot APIs and WebSocket-based features for a real-time audience engagement platform. Integrated GenAI-powered content suggestions using LLMs, prompt engineering and MCP servers.",
+    icon: React.createElement(CgWorkAlt),
+    date: "May 2024 - Nov 2024",
+  },
+    {
     title: "Master of Computer Applications",
     location: "Bangalore, India",
     description:
-      "I came across to learn an advanced curicullum and upskilled myself in various technical aspects",
+      "Focused on software development, programming fundamentals and database technologies.",
     icon: React.createElement(LuGraduationCap),
     date: "2022 - 2024",
-  },
-  {
-    title: "Software Engineer Intern",
-    location: "Flocci Technologies Private Ltd.",
-    description:
-      "Developed backend services using Spring Boot \n Built REST APIs, implemented WebSocket-based live communication, secured APIs with JWT, and worked with MongoDB to support scalable real-time features ",
-    icon: React.createElement(CgWorkAlt),
-    date: "May 2024 - Oct 2024",
-  },
-  {
-    title: "Software Engineer",
-    location: "LTM, Noida",
-    description:
-      "Developed and maintained Spring Boot backend services for a fintech loan origination platform \n Built secure REST APIs, integrated Kafka for asynchronous event processing and optimized database performance",
-    icon: React.createElement(CgWorkAlt)/*(FaReact)*/,
-    date: "Dec 2024 - Present",
   }, 
 ] as const;
 
@@ -81,22 +83,67 @@ export const projectsData = [
   }, */
 ] as const;
 
+
 export const skillsData = [
-  "Java",
-  "Spring Boot",
-  "Spring Security",
-  "Spring JPA",
-  "JWT",
-  "JavaScript",
-  "React.js",
-  "Node.js",
-  "Next.js",
-  "Redux",
-  "Express.js",
-  "MySQL",
-  "PostgreSQL",
-  "MongoDB",
-  "Git",
-  "Kafka",
-  "Redis"
-] as const;
+  {
+    category: "Backend & Databases",
+    description: "Building secure, scalable backend systems",
+    skills: [
+      "Spring Boot",
+      "Spring MVC",
+      "Spring Security",
+      "Spring AI",
+      "Spring Data JPA",
+      "Hibernate",
+      "JWT",
+      "REST APIs",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Redis",
+      "Kafka",
+    ],
+  },
+  {
+    category: "AI & Generative AI",
+    description: "Integrating LLMs and intelligent workflows",
+    skills: [
+      "LLM Integration",
+      "RAG",
+      "LangChain",
+      "LangGraph",
+      "MCP",
+      "Amazon Bedrock",
+      "Amazon Textract",
+      "Embeddings",
+      "pgvector",
+      "Agentic AI",
+    ],
+  },
+  {
+    category: "Frontend",
+    description: "Building interactive user interfaces",
+    skills: ["React.js", "Redux"],
+  },
+  {
+    category: "Languages",
+    description: "Programming languages",
+    skills: ["Java", "JavaScript", "Python"],
+  },
+  {
+    category: "Tools & Testing",
+    description: "Development, deployment and testing",
+    skills: [
+      "Git",
+      "Postman",
+      "Docker",
+      "Jenkins",
+      "JUnit",
+      "Mockito",
+      "Agile (Jira)",
+    ],
+  },
+];
+
